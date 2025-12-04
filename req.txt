@@ -1,0 +1,2 @@
+pip install flwr==1.5.0 torch torchvision pandas numpy scikit-learn imbalanced-learn web3 didkit
+pip install py-solc-x
